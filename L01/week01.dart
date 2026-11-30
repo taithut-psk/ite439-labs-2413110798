@@ -1,6 +1,6 @@
 // ============================================================
 // L01 — Dart พื้นฐาน (ITE-439 สัปดาห์ที่ 1)
-// ชื่อ-สกุล: ______________________  รหัสนักศึกษา: ____________
+// ชื่อ-สกุล: 2413110798  รหัสนักศึกษา: 2413110798
 // ============================================================
 //
 // วิธีทำ
@@ -59,19 +59,23 @@ String bmi(double weight, double height) {
 // ใบ้: ไม่ต้องเขียน for loop เอง ลองดู .reduce() หรือ .fold()
 //      เช่น list.reduce((a, b) => a > b ? a : b)
 // ------------------------------------------------------------
-String average(List<int> numbers) {
+String average(List<int> scores) {
   // TODO
-  return '';
+  int total = (scores
+  .reduce((a , b) => a + b )); 
+  return (total / scores.length).toStringAsFixed(2);
 }
 
-int highest(List<int> numbers) {
+int highest(List<int> scores) {
   // TODO
-  return 0;
+  return scores
+  .reduce((a , b) => a > b ? a : b );
 }
 
-int lowest(List<int> numbers) {
+int lowest(List<int> scores) {
   // TODO
-  return 0;
+  return scores
+  .reduce((a , b) => a < b ? a : b );
 }
 
 // ------------------------------------------------------------
@@ -93,7 +97,10 @@ const List<Map<String, dynamic>> students = [
 
 List<String> topStudentNames(List<Map<String, dynamic>> list) {
   // TODO
-  return [];
+  return list
+  .where((it) => (it['score'] as int) > 80 )
+  .map((it) => it['name'])
+  .toList();
 }
 
 // ------------------------------------------------------------
