@@ -61,7 +61,7 @@ String bmi(double weight, double height) {
 // ------------------------------------------------------------
 String average(List<int> numbers) {
   // TODO
-  final total = numbers.reduce((a, b) => a + b);
+  final total = numbers.reduce((a, b) => a + b); //ผลรวม
   return (total / numbers.length).toStringAsFixed(2);
 }
 
