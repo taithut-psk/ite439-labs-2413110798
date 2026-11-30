@@ -45,7 +45,8 @@ void main() {
 // ------------------------------------------------------------
 String bmi(double weight, double height) {
   // TODO: เขียนโค้ดตรงนี้
-  return '';
+  double bmiCal = weight / (height * height);
+  return bmiCal.toStringAsFixed(2);
 }
 
 // ------------------------------------------------------------
