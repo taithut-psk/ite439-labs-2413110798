@@ -114,7 +114,7 @@ List<String> topStudentNames(List<Map<String, dynamic>> list) {
 // ------------------------------------------------------------
 int nicknameLength(String? nickname) {
   // TODO
-  return 0;
+   return nickname?.length ?? 0;;
 }
 
 // ------------------------------------------------------------
