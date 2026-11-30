@@ -1,6 +1,6 @@
 // ============================================================
 // L01 — Dart พื้นฐาน (ITE-439 สัปดาห์ที่ 1)
-// ชื่อ-สกุล: ไททัศน์ พงศ์สกุล รหัสนักศึกษา: 2413110798
+// ชื่อ-สกุล: ______________________  รหัสนักศึกษา: ____________
 // ============================================================
 //
 // วิธีทำ
@@ -61,18 +61,17 @@ String bmi(double weight, double height) {
 // ------------------------------------------------------------
 String average(List<int> numbers) {
   // TODO
-  final total = numbers.reduce((a, b) => a + b); //ผลรวม
-  return (total / numbers.length).toStringAsFixed(2);
+  return '';
 }
 
 int highest(List<int> numbers) {
   // TODO
-  return numbers.reduce((a, b) => a > b ? a : b);
+  return 0;
 }
 
 int lowest(List<int> numbers) {
   // TODO
-  return numbers.reduce((a, b) => a > b ? a : b);
+  return 0;
 }
 
 // ------------------------------------------------------------
@@ -94,10 +93,7 @@ const List<Map<String, dynamic>> students = [
 
 List<String> topStudentNames(List<Map<String, dynamic>> list) {
   // TODO
-  return list
-      .where((std) => std['score'] as int >= 80) // ย่อ student = std
-      .map((std) => std['name'] as String)
-      .toList();
+  return [];
 }
 
 // ------------------------------------------------------------
@@ -114,7 +110,7 @@ List<String> topStudentNames(List<Map<String, dynamic>> list) {
 // ------------------------------------------------------------
 int nicknameLength(String? nickname) {
   // TODO
-  return nickname?.length ?? 0;
+  return 0;
 }
 
 // ------------------------------------------------------------
@@ -136,7 +132,5 @@ const List<Map<String, dynamic>> products = [
 
 List<String> topThreeExpensive(List<Map<String, dynamic>> list) {
   // TODO
-  final sort = [...list]
-    ..sort((a, b) => (b['price'] as int).compareTo(a['price'] as int));
-  return sort.take(3).map((product) => product['name'] as String).toList();;
+  return [];
 }
