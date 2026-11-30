@@ -136,5 +136,7 @@ const List<Map<String, dynamic>> products = [
 
 List<String> topThreeExpensive(List<Map<String, dynamic>> list) {
   // TODO
-  return [];
+  final sort = [...list]
+    ..sort((a, b) => (b['price'] as int).compareTo(a['price'] as int));
+  return sort.take(3).map((product) => product['name'] as String).toList();
 }
