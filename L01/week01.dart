@@ -95,8 +95,8 @@ const List<Map<String, dynamic>> students = [
 List<String> topStudentNames(List<Map<String, dynamic>> list) {
   // TODO
   return list
-      .where((student) => student['score'] as int >= 80)
-      .map((student) => student['name'] as String)
+      .where((std) => std['score'] as int >= 80)
+      .map((std) => std['name'] as String)
       .toList();
 }
 
@@ -114,7 +114,7 @@ List<String> topStudentNames(List<Map<String, dynamic>> list) {
 // ------------------------------------------------------------
 int nicknameLength(String? nickname) {
   // TODO
-  return 0;
+  return nickname?.length ?? 0;
 }
 
 // ------------------------------------------------------------
