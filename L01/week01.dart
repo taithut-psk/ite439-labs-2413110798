@@ -94,7 +94,10 @@ const List<Map<String, dynamic>> students = [
 
 List<String> topStudentNames(List<Map<String, dynamic>> list) {
   // TODO
-  return [];
+   return list
+      .where((std) => std['score'] as int >= 80) // ย่อ student = std
+      .map((std) => std['name'] as String)
+      .toList();
 }
 
 // ------------------------------------------------------------
