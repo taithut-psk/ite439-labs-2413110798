@@ -17,7 +17,7 @@ import 'theme/app_theme.dart';
 //   เลขอื่น = หน้า Login
 //
 // ก่อนส่งงาน ตั้งเป็น 2
-const int kScreen = 1;
+const int kScreen = 2;
 
 void main() {
   runApp(const MyApp());
