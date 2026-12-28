@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app_style.dart';
 
 class InfoRow extends StatelessWidget {
+
   // ข้อ 3 ตัวแปร 3 ตัว: icon · label · value
 
   const InfoRow({super.key});
